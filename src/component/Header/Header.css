@@ -1,0 +1,36 @@
+.header{
+height: 20px;
+display: flex;
+justify-content: space-between;
+padding: 24px 42px;
+background-color: #000000;
+
+}
+.hl{
+    font-family: Epilogue;
+font-weight: 600;
+font-size: 20px;
+line-height: 30px;
+letter-spacing: 0%;
+vertical-align: middle;
+color: #FFFFFF;
+text-decoration: none;
+}
+.link{
+    display:flex;
+    width: 209;
+height: 27;
+gap: 24px;
+color:#FFFFFF;
+
+}
+.ab{
+    font-family: Epilogue;
+font-weight: 400;
+font-size: 17px;
+line-height: 27px;
+letter-spacing: 0%;
+vertical-align: middle;
+color:#FFFFFF;
+text-decoration: none;
+}

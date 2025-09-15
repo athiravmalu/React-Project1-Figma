@@ -1,0 +1,23 @@
+.prjct{
+height: 1030px;
+background: #4F4F4F;
+padding:42px 24px;
+}
+.hd{
+    font-family: Epilogue;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 32px;
+line-height: 42px;
+letter-spacing: 0%;
+text-align: center;
+color: #FFFFFF;
+
+}
+.grid1{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+   margin:60px -20px 10px 7px;
+    padding-left: 50px;
+    
+}

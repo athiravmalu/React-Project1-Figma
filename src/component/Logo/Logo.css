@@ -1,0 +1,23 @@
+.log{
+    display: flex;
+
+height: 130.8px;
+justify-content: space-between;
+background: #000000;
+
+}
+.img1{
+    margin: 46px 46px 68px;
+}
+.img2{
+    margin:50px 50px 181.34px;
+}
+.img3{
+    margin:42px 42px 181.34px;
+}
+.img4{
+    margin:56px 56px 181.34px;
+}
+.img5{
+    margin:43px 43px 181.34px;
+}

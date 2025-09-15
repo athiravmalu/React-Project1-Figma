@@ -1,0 +1,44 @@
+body{
+    height: 100vh;
+    width: 100vw;
+
+}
+.formm{
+    height: 500px;
+    width: 500px;
+    background-color: rgb(196, 191, 191);
+    margin: 100px 200px 200px 400px;
+     display: flex;
+   flex-direction: column;
+   
+}
+h2{
+    text-align: center;
+    color: rgb(80, 77, 74);
+}
+.form-cont{
+    display: flex;
+    flex-direction: column;
+}
+.em{
+width: 50px;
+height: 20px;
+min-width: 320px;
+max-width: 520px;
+margin: 10px 20px 20px 60px;
+
+}
+.sbmtt{
+    margin: 0px 200px 200px 130px;
+    border-radius: 10px;
+    border-color: rgb(177, 63, 167);
+    cursor: pointer;
+    background-color: burlywood;
+    color:rgb(13, 13, 14);
+}
+.sbmtt:hover{
+    background-color: rgb(240, 229, 229);
+
+}
+
+

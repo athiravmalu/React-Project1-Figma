@@ -1,0 +1,26 @@
+.testmonial{
+height: 852px;
+padding: 42px 24px;
+background: #000000;
+
+}
+.test{
+font-family: Epilogue;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 32px;
+line-height: 42px;
+text-align: center;
+color: #FFFFFF;
+
+}
+.grid2{
+display:grid;
+grid-template-columns: repeat(3,1fr);
+margin:126px 24px 42px 24px;
+padding-left: 20px;
+}
+.te1{
+    margin:-5px 30px 30px 30px;
+
+}
