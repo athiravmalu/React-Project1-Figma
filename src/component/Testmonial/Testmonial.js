@@ -1,4 +1,4 @@
-import React from 'react'
+
 import './Testmonial.css'
 import te1 from '../../assets/images/Testimonial Card (1).png'
 import te2 from '../../assets/images/Testimonial Card (1).png'

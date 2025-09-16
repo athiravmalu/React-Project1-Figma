@@ -1,4 +1,4 @@
-import React from 'react'
+
 import './Project.css'
 import pr1 from '../../assets/images/Gallery Card.png'
 import pr2 from '../../assets/images/Component 9.png'

@@ -1,4 +1,4 @@
-import React from 'react'
+
 import './Logo.css'
 import logoImage from '../../assets/images/Group 5334 (1).png'
 import logoImage1 from '../../assets/images/nike.png'

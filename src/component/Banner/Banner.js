@@ -1,4 +1,4 @@
-import React from 'react'
+
 import './Banner.css'
 import bannerImage from '../../assets/images/HeaderImage 1 (1).png'
 

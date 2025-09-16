@@ -1,4 +1,4 @@
-import React from 'react'
+
 import './Last.css'
 import link from '../../assets/images/Social Links.png'
 

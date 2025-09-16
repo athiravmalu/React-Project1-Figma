@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import  { useState } from 'react'
 import Banner from '../component/Banner/Banner'
 import Logo from '../component/Logo/Logo';
 import Picture from '../component/Picture/Picture';

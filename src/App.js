@@ -1,12 +1,7 @@
-import logo from './logo.svg';
+
 import './App.css';
 import Header from './component/Header/Header';
-import Banner from './component/Banner/Banner';
-import Logo from './component/Logo/Logo';
-import Picture from './component/Picture/Picture';
-import Project from './component/project/Project';
-import Testmonial from './component/Testmonial/Testmonial';
-import Last from './component/Last/Last';
+
 import {Route, Routes,BrowserRouter} from 'react-router-dom'
 import About from './Pages/About';
 import Work from './Pages/Work';

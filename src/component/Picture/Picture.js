@@ -1,4 +1,4 @@
-import React from 'react'
+
 import './Picture.css'
 import card from '../../assets/images/Skills Card.png'
 import card1 from '../../assets/images/Skills Card (1).png'
