@@ -20,7 +20,7 @@ function Picture() {
 
                      {
         pict.map((i)=>(
-         <div className='card1'><img src={i.pictu}/></div>
+         <div className='card1'><img src={i.pictu} alt="card-image" /></div>
         ))
     }
                 {/* <div className="card1">

@@ -13,7 +13,7 @@ function Last() {
                           
                  <div class="hddd">This is a  template figma,turned into code using Anima,learn more at Anima APP.com this is a  template figma file,turned into code using anima.Learn more at animaAPP.com
                  </div>
-        <div class="links"><img src={link}/></div>
+        <div class="links"><img src={link} alt="last-image" /></div>
                         </div>
                     
                      </div>

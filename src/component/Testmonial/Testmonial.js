@@ -29,7 +29,7 @@ function Testmonial() {
 
 {
                     testmon.map((i)=>(
-                        <div className="te1"><img src={i.test}/></div>
+                        <div className="te1"><img src={i.test} alt="testmonial-image" /></div>
 
                     ))
 }

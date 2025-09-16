@@ -33,7 +33,7 @@ const logo=[{
 
         {
             logo.map((i) =>(
-                 <div className="img1"><img src={i.logoimage} /></div>
+                 <div className="img1"><img src={i.logoimage} alt="logo-image"  /></div>
 
 
             ))

@@ -33,7 +33,7 @@ const prj=[{
 
     {
         prj.map((i)=>(
-         <div className='pr1'><img src={i.prjc}/></div>
+         <div className='pr1'><img src={i.prjc} alt="project-image" /></div>
         ))
     }
 
